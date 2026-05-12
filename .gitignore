@@ -1,1 +1,6 @@
 .env
+.SSH_Private_Key
+.DS_Store
+__pycache__/
+*.pyc
+.Rhistory
